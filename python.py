@@ -1,5 +1,3 @@
-from datetime import time
-
 
 print('Hello world') #console.log
 print(type('')) #check tipo
@@ -115,3 +113,39 @@ tpl1 = ('a', 'b', 'c')
 tpl2 = ('d', 'e', 'f')
 tpl3 = tpl1 + tpl2 # concatenate tuples
 print(tpl3) # ('a', 'b', 'c', 'd', 'e', 'f')
+
+#sets
+st = set()
+st = {1, 2, 3, 4, 5}
+print(st) # {1, 2, 3, 4, 5}
+print(len(st)) # 5 
+print(3 in st) # True
+st.add(6) # add an element to the set
+print(st) # {1, 2, 3, 4, 5, 6}
+st.update([7, 8, 9]) # add multiple elements to the set
+print(st) # {1, 2, 3, 4, 5, 6, 7, 8, 9}
+st.remove(9) # remove an element from the set
+st.pop() # remove a random element from the set
+print(st) # {2, 3, 4, 5, 6, 7, 8}
+st.clear() # remove all elements from the set
+print(st) # set()
+lst = [1, 2, 3, 4, 5]
+st = set(lst) # convert list to set
+print(st) # {1, 2, 3, 4, 5}
+
+st1 ={'a', 'b', 'c'}  
+st2 ={'d', 'e', 'f'}
+st3 = st1.union(st2) # union of two sets
+st1.update(st2) # update st1 with st2
+print(st1) # {a, b, c, d, e, f}
+
+stA = {1, 2, 3}
+stB = {3, 4, 5}
+stC = stA.intersection(stB) # intersection of two sets
+print(stC) # {3}
+
+st1 = {'item1', 'item2', 'item3', 'item4'}
+st2 = {'item2', 'item3'}
+print(st2.issubset(st1)) # True
+print(st1.issuperset(st2)) # True
+print(st1.difference(st2)) # {'item1', 'item4'}
